@@ -5,7 +5,8 @@
 - [[Retrieval Quality]]
 - [[Hybrid Search]]
 - [[Evaluation Ledger]]
+- [[Citation Debt]]
 
-## Baseline
+## Branch focus
 
-The baseline is intentionally healthy: claims cite source papers, concepts link back to claims, and evaluation examples are local Markdown records.
+The branch intentionally mixes strong provenance with citation gaps so Pro health, provenance, and knowledge diff surfaces can be checked together.
