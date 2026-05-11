@@ -1,19 +1,16 @@
-# Research Knowledge Brain Fixture
+# Research Provenance And Diff Fixture
 
-Feature surface:
-- `brain.basic`
-- `brain.workspace`
-- `brain.advanced_health`
-- `brain.health_findings`
-- `brain.provenance`
-- `brain.knowledge_diff`
-- `brain.evals`
+This branch adds a claim, changes citation quality, and includes an evaluation example that does not require LLM connectivity.
 
-Intended Commentary URLs:
-- PR review: `/review/github/commentary-dev/commentary-brain-research-fixtures/pull/<pr-number>?brain=1`
-- Direct document: `/review/github/commentary-dev/commentary-brain-research-fixtures/document?branch=main&file=claims%2Fretrieval-quality.md&brain=1`
+Expected Commentary outcomes:
+- Knowledge diff lists a new claim and a revised claim.
+- Provenance shows explicit source references for the cited claim.
+- Advanced health flags the uncited claim and missing source path as possible issues.
+- Commentable findings can be created against the missing citation.
+- Evaluations show a golden question with expected pages and a reviewer grade.
 
-Expected baseline outcomes:
-- `papers/`, `concepts/`, and `claims/` classify as a research brain.
-- Cited claims show explicit source paths.
-- The evaluation ledger can be reviewed without LLM connectivity.
+Suggested route:
+
+```text
+/review/github/commentary-dev/commentary-brain-research-fixtures/pull/<pr-number>?brain=1&file=claims%2Fretrieval-quality.md
+```
